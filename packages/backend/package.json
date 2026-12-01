@@ -40,7 +40,7 @@
   "dependencies": {
     "@kubernetes/client-node": "2.0.2",
     "@scalar/openapi-parser": "^0.29.29",
-    "undici": "^8.13.1",
+    "undici": "^8.14.0",
     "js-yaml": "^5.2.0",
     "semver": "^7.8.6",
     "yaml": "^2.9.1",
