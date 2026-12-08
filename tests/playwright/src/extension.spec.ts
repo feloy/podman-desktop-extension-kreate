@@ -22,7 +22,7 @@ import * as path from 'node:path';
 
 import type { Locator, Page } from '@playwright/test';
 import type { NavigationBar, Runner } from '@podman-desktop/tests-playwright';
-import { expect, PreferencesPage, RunnerOptions, StatusBar, test } from '@podman-desktop/tests-playwright';
+import { expect, PreferencesPage, RunnerOptions, test } from '@podman-desktop/tests-playwright';
 
 const EXTENSION_PREINSTALLED = process.env.EXTENSION_PREINSTALLED === 'true';
 const EXTENSION_LABEL = 'podman-desktop.kreate';
@@ -164,7 +164,14 @@ test.describe.serial('Kreate extension', { tag: '@integration' }, () => {
     await settingsBar.expandPreferencesTab();
     const preferencesPage = await settingsBar.openTabPage(PreferencesPage);
     await preferencesPage.selectKubeFile(profileKubeconfig);
-    await new StatusBar(page).validateKubernetesContext('envtest');
+
+    // The status bar icon retains the tooltip text across Podman Desktop versions.
+    const contextButton = page
+      .getByRole('contentinfo', { name: 'Status Bar' })
+      .getByRole('button')
+      .filter({ has: page.locator('[data-task-button="Current Kubernetes context" i]') });
+    await expect(contextButton).toBeVisible();
+    await expect(contextButton).toHaveText('envtest');
 
     webview = await openKreateWebview(runner, page, navigationBar);
     await expect(webview.getByRole('heading', { name: 'Create Kubernetes resources' })).toBeVisible();
