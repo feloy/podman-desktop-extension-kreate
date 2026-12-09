@@ -7,7 +7,7 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@podman-desktop/tests-playwright": "1.31.0",
     "@types/node": "^24",
     "typescript": "^5.9.3",
