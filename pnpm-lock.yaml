@@ -197,8 +197,8 @@ importers:
         specifier: 2.0.2
         version: 2.0.2(supports-color@10.2.2)
       '@scalar/openapi-parser':
-        specifier: ^0.29.30
-        version: 0.29.30
+        specifier: ^0.29.32
+        version: 0.29.32
       js-yaml:
         specifier: ^5.4.2
         version: 5.4.2
@@ -279,8 +279,8 @@ importers:
         specifier: 2.0.2
         version: 2.0.2(supports-color@10.2.2)
       '@scalar/openapi-parser':
-        specifier: ^0.29.30
-        version: 0.29.30
+        specifier: ^0.29.32
+        version: 0.29.32
       js-yaml:
         specifier: ^5.4.2
         version: 5.4.2
@@ -961,36 +961,36 @@ packages:
   '@rtsao/scc@1.1.0':
     resolution: {integrity: sha512-zt6OdqaDoOnJ1ZYsCYGt9YmWzDXl4vQdKTyJev62gFhRGKdx7mcT54V9KIjg+d2wi9EXsPvAPKe7i7WjfVWB8g==}
 
-  '@scalar/helpers@0.21.0':
-    resolution: {integrity: sha512-nHjnvFOspXPRwxPh7lrykO2PhF1WrCtfPZa6dLqZt55+eIhfuFzacv3K/O1yLipvQ/vUbw0/2x2WXXoMDiCSDg==}
+  '@scalar/helpers@0.21.1':
+    resolution: {integrity: sha512-VrrDzr0hqZbz7MYwCCY98qPb4vYOFVborqqwmyFhtSpM7ETGLzIbyNFCYr9rk8bQvbov0FotiYXgfUBASduGog==}
     engines: {node: '>=22'}
 
-  '@scalar/json-magic@0.24.0':
-    resolution: {integrity: sha512-US6F3df23rb6Pla6npjhd9K3gI2/LyfGII5wzr8pFWZJwFbxamBkBSA+3AARxz1S7M395HSdLGsevA6M9sKcUw==}
+  '@scalar/json-magic@0.24.1':
+    resolution: {integrity: sha512-dY6uF3pO1CnxFBaYVj1W/vjJg2PJyZZVqA1TaO8/0VWRU0LCdrVozdloPp/fQr5q3oRjrcjWCiskly/3P1+uGg==}
     engines: {node: '>=22.19.0'}
 
-  '@scalar/json-schema-validator@0.1.27':
-    resolution: {integrity: sha512-jIRcyQWfjlR0KLkY5Fw1W+oDv5JZo9pTULMARDNR2I2UZdSJmj4lVGr8E8LOixRmXgPUtVApGR8YEXcEINiC6Q==}
+  '@scalar/json-schema-validator@0.1.29':
+    resolution: {integrity: sha512-iDXauXBztB1LMTvofBfbdYEiDbNBhHH/EafjTH6/cqEL0NNwujKZooQ2ZowOM103eQXouFrLqzDbLNFBllLZlA==}
     engines: {node: '>=22'}
 
-  '@scalar/openapi-parser@0.29.30':
-    resolution: {integrity: sha512-XHzWu+cSZ3UnJ/sFWOLNEcwI7cRYnLCTDr8XWTmjNgMTmGpv31mnu+iV+2uFZOVY/x2kr8qF3NOPmekTKVEhbA==}
+  '@scalar/openapi-parser@0.29.32':
+    resolution: {integrity: sha512-FZQJIEezjfXcmxw2cmM9X6zrWxFUev4WIgGKyCGpeIbfa4W0ihlIRcqd5DEFCOhkbk002XN2+RQpOwfGVx6+LQ==}
     engines: {node: '>=22'}
 
   '@scalar/openapi-types@0.9.10':
     resolution: {integrity: sha512-rQVlvSLXvP3ljCY7BqKeJ07EjqtzJyaj1OTMVRVRBftmNmxupmmx1xNTnuLnaJIfGnrNEFLW7kyJofzH43wUPg==}
     engines: {node: '>=22'}
 
-  '@scalar/openapi-upgrader@0.5.4':
-    resolution: {integrity: sha512-R+0hsM0uT1nbxWrsLwahkHoNmA06Zblc1ZC8IpUGCguGsqZL133pbyuMKprBIEue0bcJD/AY5hFxV5YsnDDFIA==}
+  '@scalar/openapi-upgrader@0.5.5':
+    resolution: {integrity: sha512-LfKDkZAsE/zqBlSKd56tXEVQCSHhWwyisE0UHGYQWAvBRziyaMSuxOtAdkxZ2+VkBDRteODvHTwIbGc74EBq4w==}
     engines: {node: '>=22'}
 
-  '@scalar/openapi-validator@0.1.28':
-    resolution: {integrity: sha512-0mljnenIx6t9V3cAAD72Y2QPd/1it3s67ruFxhGfkBybuhD5qDCG0P7GbEZ98g/usHYAltHEaJntzWF2Cifwvg==}
+  '@scalar/openapi-validator@0.1.30':
+    resolution: {integrity: sha512-6ASMhkRAX/4rjBGV7+vBbgwn+evMtcnW+IjEyA0Idp/I2RyikuyMMDzVtirj4OGRKjkugLVzdJGpIcIQXRb3rQ==}
     engines: {node: '>=22'}
 
-  '@scalar/types@0.34.0':
-    resolution: {integrity: sha512-Je+/3uKnJhGU4p4U0Zg+DmyYoldPhe8jKAlSzMk+lh7cKegV/gkPBfjgtWQ+yXiAfIUBe0vwISUI7aupGxKOIw==}
+  '@scalar/types@0.34.2':
+    resolution: {integrity: sha512-8dLigkQbwngZzClqP7RJngjeF/MpXjqfj/8Cfs3WJClJZcKC1dS1Dq4t00ZRLX5zmSRGAp/DZq9qH5wvVwENgQ==}
     engines: {node: '>=22'}
 
   '@sonarsource/analyzer-commons-configurations@2.31.0-5284':
@@ -3620,51 +3620,51 @@ snapshots:
 
   '@rtsao/scc@1.1.0': {}
 
-  '@scalar/helpers@0.21.0': {}
+  '@scalar/helpers@0.21.1': {}
 
-  '@scalar/json-magic@0.24.0':
+  '@scalar/json-magic@0.24.1':
     dependencies:
-      '@scalar/helpers': 0.21.0
+      '@scalar/helpers': 0.21.1
       pathe: 2.0.3
       undici: 8.14.0
       yaml: 2.9.1
 
-  '@scalar/json-schema-validator@0.1.27':
+  '@scalar/json-schema-validator@0.1.29':
     dependencies:
-      '@scalar/helpers': 0.21.0
-      '@scalar/types': 0.34.0
+      '@scalar/helpers': 0.21.1
+      '@scalar/types': 0.34.2
       ajv: 8.20.0
       ajv-draft-04: 1.0.0(ajv@8.20.0)
       ajv-formats: 3.0.1
       yaml: 2.9.1
 
-  '@scalar/openapi-parser@0.29.30':
+  '@scalar/openapi-parser@0.29.32':
     dependencies:
-      '@scalar/helpers': 0.21.0
-      '@scalar/json-magic': 0.24.0
+      '@scalar/helpers': 0.21.1
+      '@scalar/json-magic': 0.24.1
       '@scalar/openapi-types': 0.9.10
-      '@scalar/openapi-upgrader': 0.5.4
-      '@scalar/openapi-validator': 0.1.28
-      '@scalar/types': 0.34.0
+      '@scalar/openapi-upgrader': 0.5.5
+      '@scalar/openapi-validator': 0.1.30
+      '@scalar/types': 0.34.2
       yaml: 2.9.1
 
   '@scalar/openapi-types@0.9.10': {}
 
-  '@scalar/openapi-upgrader@0.5.4':
+  '@scalar/openapi-upgrader@0.5.5':
     dependencies:
-      '@scalar/helpers': 0.21.0
+      '@scalar/helpers': 0.21.1
       '@scalar/openapi-types': 0.9.10
 
-  '@scalar/openapi-validator@0.1.28':
+  '@scalar/openapi-validator@0.1.30':
     dependencies:
-      '@scalar/helpers': 0.21.0
-      '@scalar/json-schema-validator': 0.1.27
-      '@scalar/types': 0.34.0
+      '@scalar/helpers': 0.21.1
+      '@scalar/json-schema-validator': 0.1.29
+      '@scalar/types': 0.34.2
       yaml: 2.9.1
 
-  '@scalar/types@0.34.0':
+  '@scalar/types@0.34.2':
     dependencies:
-      '@scalar/helpers': 0.21.0
+      '@scalar/helpers': 0.21.1
       nanoid: 6.0.2
       type-fest: 5.10.0
       zod: 4.6.7
